@@ -1,0 +1,28 @@
+body{
+
+    text-align: center;
+    justify-content: center;
+    border:2px solid gray;
+    width:300px;
+    padding:10px;
+    margin-left:400px;
+    background-color: black;
+    margin-top: 200px;
+    }
+.container{
+    background-color: gray;
+    padding: 5px;
+    margin:20px;
+}
+
+input{
+    background-color: white;
+    color:black;
+    box-shadow: 2px 4px 6px 8px gray;
+    
+}
+button:hover{
+    cursor: pointer;
+    background-color: black;
+    color:white;
+}
